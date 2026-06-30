@@ -1,0 +1,56 @@
+.actions {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 860px;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.progress {
+    color: #8f6f92;
+    font-size: 0.94rem;
+    letter-spacing: 0.02em;
+}
+
+.actionButton {
+    appearance: none;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #f9d0e4 0%, #d9c1ff 100%);
+    color: #461f41;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.actionButton:hover:not(:disabled),
+.actionButton:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(206, 162, 215, 0.22);
+}
+
+.actionButton:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.secondary {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(214, 175, 213, 0.45);
+    color: #5d3b5e;
+}
+
+@media (max-width: 640px) {
+    .actions {
+        grid-template-columns: 1fr;
+    }
+
+    .center {
+        order: -1;
+    }
+}

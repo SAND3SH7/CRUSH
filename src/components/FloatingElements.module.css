@@ -1,0 +1,67 @@
+.scene {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.shape {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-radius: 100px;
+    opacity: 0.74;
+    animation: float 10s ease-in-out infinite;
+}
+
+.petal {
+    background: radial-gradient(circle, rgba(255, 210, 226, 0.95), rgba(255, 245, 255, 0.3));
+}
+
+.heart {
+    background: radial-gradient(circle, rgba(235, 194, 253, 0.95), rgba(255, 245, 255, 0.35));
+}
+
+.one {
+    top: 12%;
+    left: 14%;
+    animation-duration: 11s;
+}
+
+.two {
+    top: 22%;
+    left: 72%;
+    animation-duration: 9s;
+}
+
+.three {
+    top: 45%;
+    left: 16%;
+    animation-duration: 12s;
+}
+
+.four {
+    top: 58%;
+    left: 82%;
+    animation-duration: 10s;
+}
+
+.five {
+    top: 78%;
+    left: 40%;
+    animation-duration: 13s;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(0.96);
+        opacity: 0.72;
+    }
+
+    50% {
+        transform: translateY(-22px) scale(1.05);
+        opacity: 1;
+    }
+}
